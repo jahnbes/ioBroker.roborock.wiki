@@ -1,37 +1,42 @@
+# Objekte und ihre Bedeutung im Adapter iobroker.roborock
+
 Diese Liste soll neuen Nutzern eine Hilfestellung bei der Verwendung des Adapters sein.
 
-Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe gibt. Ich nutze einen Roborock S7 MaxV ohne Absaug- oder Wischstation. Somit kann ich zu Objekte des Adapters, die damit zusammenhängen, nichts sagen. Ich kann sie nicht mal zweifelsfrei erkennen. Aber vielleicht Ihr.
+Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe gibt, u.a. nutze ich einen Roborock S7 MaxV ohne Absaug- oder Wischstation. Somit kann ich zu Objekte des Adapters, die damit zusammenhängen, nichts sagen. Ich kann sie nicht mal zweifelsfrei erkennen. Aber vielleicht Ihr.
 
 * ## cleaninginfo.*
 
-  * clean_area - Total Area
+  * **clean_area** - Total Area
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Summe der gereinigten Fläche in m²|
 
-  * clean_count - Cycles
+  * **clean_count** - Cycles
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Gesamtzahl der Reinigungszyklen |
 
-  * clean_time - Total Time
+  * **clean_time** - Total Time
 
     | Wert | Bedeutung                         |
     | :---:  | :---                               |
     | n    | Dauer insgesamt in Stunden |
 
-  * dust_collection_count - Times Dust Collectede
+  * **dust_collection_count** - Times Dust Collectede
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | ? |
 
 * ## cleaninginfo.Records.n
 
-  * cleaninginfo.Records.n
+  * **cleaninginfo.Records.n**
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | Nummer des Reinigungsvorganges |
 
-
+  * **area** - Cleaning Area
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n    | gereinigte Fläche in m² |
