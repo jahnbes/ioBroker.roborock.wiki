@@ -94,31 +94,43 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 * ## commands.*
 
   * **app_charge** - Charge vacuum
+    >Laden beginnen
+
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Andocken an Ladestation, Laden beginnt |
 
   * **app_pause** - Pause vacuum
+    > Unterbrechnung /  Pause
+  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Pause beginnt |
 
   * **app_segment_clean** - Start room cleaning
+    > Einzelzimmerreinigung
+  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Start Einzelzimmerreinigung |
 
   * **find_me** - Find me
+    > Suche nach dem Roboter
+  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | suchen, Roboter meldet sich vom aktuellen Standort |
 
   * **resume_segment_clean** - Resume room cleaning
+    > Einzelzimmerreinigung fortsetzen
+  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Fortsetzen der Einzelzimmerreinigung |
 
   * **resume_zoned_clean** - Resume zone cleaning
+    > Zonenreinigung fortsetzen
+  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Fortsetzen der Zonenreinigung |
