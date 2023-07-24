@@ -177,7 +177,33 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
 * ## consumables.*
 
-  > Kommt in Kürze
+  * **125** - Main brush life
+    > Hauptbürste
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0 … 100 % | Zustand der Hauptbürste (Nutzungsdauer, ok = 100%) |
+
+  * **126** - Side brush life
+    > seitliche Bürste
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0 … 100 % | Zustand der seitlichen Bürste  (Nutzungsdauer, ok = 100%) |
+
+  * **127** - Filter life
+    > Filter
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0 … 100 % | Zustand des Staubfilters (Nutzungsdauer, ok = 100%) |
+
+  * **sensor_dirty_time** - Sensors time since last cleaning
+    > Zustand der Sensoren
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n | Zeit seit der letzten Reinigung in Stunden |
 
 * ## deviceStatus.*
 
