@@ -212,8 +212,158 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | -1 | nein (nicht beim Rückkehren) |
+    | -1 | nein (ist nicht beim Rückkehren) |
     | 0 | fährt zurück |
+
+  * **battery** - Battery Percentage
+    > Ladezustand des Akkus
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0 … 100 % | Akkuladezustand |
+
+  * **carpet_clean_mode** - Carpet Avoidance Mode
+    > Teppichvermeidungsmodus
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | vermeiden Teppich / avoid |
+    | 1    | anheben Wischmopp / rise |
+    | 2    | ignorieren Teppich / ignore |
+
+  * **fan_power** - Fan power
+    > Saugstärke
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 101    | leise |
+    | 102    | normal / balanced |
+    | 103    | turbo |
+    | 104    | max |
+    | 105    | aus / off |
+    | 108    | max+ |
+
+  * **home_sec_status** - Home Security Status
+    > Sicherheitsstatus (?)
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 101    | bei Kamera eingeschaltet |
+    | 102    | bei Kamera ausgeschaltet |
+
+  * **in_cleaning** - is Cleaning
+    > Reinigungsart
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | nein |
+    | 2    | Zone |
+    | 3    | Raum |
+
+  * **in_fresh_state** - in Fresh State
+    > ?
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | ? |
+    | 1    | ? |
+
+  * **in_returning** - is returning
+    > auf Rückkehr
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | ? |
+    | 1    | ? |
+
+  * **is_exploring** - is Exploring
+    > Räume erkunden, Karte erstellen
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | nein |
+    | 1    | ja |
+
+  * **is_locating** - is Locating
+    > Positionsbestimmung
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | nein |
+    | 1    | ja |
+
+  * **lab_status** - Lab Status
+    > ?
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | ? |
+
+  * **mop_mode** - Mop mode
+    > Positionsbestimmung
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 300    | normal |
+    | 301    | gründlich |
+    | 303    | gründlich+ |
+
+  * **state** - State
+    > Status
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                           |
+    | 2    | ? |
+    | 3    | inaktiv / idle |
+    | 6    | Fahrt zur Ladestation |
+    | 7    | Fernsteuerung |
+    | 8    | laden |
+    | 10   | Pause |
+    | 11   | Punktreinigung |
+    | 16   | Fahrt zum Ziel |
+    | 17   | Zonenreinigung |
+    | 17   | Raumreinigung |
+
+  * **water_box_carriage_status** - Water Box Carriage Status
+    > Wischmopp
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | entfernt |
+    | 1    | installiert |
+
+  * **water_box_custom_mode** - Scrub Intensity
+    > Wischintensität
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 200    | aus |
+    | 201    | normal |
+    | 202    | mittel |
+    | 203    | intensiv |
+
+  * **water_box_mod** - Amount of water to use
+    > ?
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 202    | mittel |
+
+  * **water_box_status** - Water Box Status
+    > Wassertank
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | entfernt |
+    | 1    | installiert |
+
+  * **water_shortage_status** - Water Shortage Status
+    > Wasserstand Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | ? |
+    | 1    | ? |
 
 * ## floors.*
 
