@@ -40,3 +40,51 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | gereinigte Fläche in m² |
+
+  * **begin** - Start cleaning time
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | ...    | Start (Tag, Uhrzeit) |
+
+  * **clean_type** - Clean Type
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 2    | ? |
+    | 3    | ? |
+
+  * **complete** - Completion Type
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 1    | ? |
+
+  * **duration** - Duration cleaning time
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n    | Reinigungsdauer in Minuten |
+
+  * **end** - End cleaning time
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | ...    | Ende (Tag, Uhrzeit) |
+
+  * **finish_reason** - Clean Finish Reason
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 54    | ? |
+    | 56    | ? |
+
+  * **map_flag** - ID of used map
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n    | Nummer der genutzten Karte, z.B. Etage |
+
+  * **start_type** - Start Type
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 2    | ? |
+    | 101    | ? |
+
+  * **wash_count** - Number of washes
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n    | Anzahl (der Reinigungen in der Waschstation?) |
