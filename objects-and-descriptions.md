@@ -87,4 +87,31 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
   * **wash_count** - Number of washes
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | n    | Anzahl (der Reinigungen in der Waschstation?) |
+    | n    | Anzahl <br> (der Reinigungen in der Waschstation?) |
+
+* ## commands.*
+
+  * **app_charge** - Charge vacuum
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | Andocken an Ladestation, <br> Laden beginnt |
+
+  * **app_pause** - Pause vacuum
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | Pause beginnt |
+
+  * **app_segment_clean** - Start room cleaning
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | Start Einzelzimmerreinigung |
+
+  * **find_me** - Find me
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | suchen, Roboter meldet sich <br> vom aktuellen Standort |
+
+  * **resume_segment_clean** - Resume room cleaning
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | Fortsetzen der Einzelzimmerreinigung |
