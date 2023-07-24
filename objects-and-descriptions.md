@@ -129,3 +129,34 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
     | 0    | vermeiden Teppich / avoid |
     | 1    | anheben Wischmopp / rise |
     | 2    | ignorieren Teppich / ignore |
+
+  * **set_custom_mode** - Sunction power
+    > Saugstärke
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 101    | leise |
+    | 102    | normal / balanced |
+    | 103    | turbo |
+    | 104    | max |
+    | 105    | aus / off |
+    | 108    | max+ |
+
+  * **set_mop_mode** - Mop Route
+    > Wischroute
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 300    | normal |
+    | 301    | gründlich |
+    | 303    | gründlich+ |
+
+  * **set_water_box_custom_mode** - Scrub intensity
+    > Wischintensität
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 200    | aus |
+    | 201    | normal |
+    | 202    | mittel |
+    | 203    | intensiv |
