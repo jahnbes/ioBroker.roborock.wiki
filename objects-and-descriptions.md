@@ -1,8 +1,10 @@
 # Objekte und ihre Bedeutung im Adapter iobroker.roborock
 
-Diese Liste soll neuen Nutzern eine Hilfestellung bei der Verwendung des Adapters sein.
+Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
-Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe gibt, u.a. nutze ich einen Roborock S7 MaxV ohne Absaug- oder Wischstation. Somit kann ich zu Objekte des Adapters, die damit zusammenhängen, nichts sagen. Ich kann sie nicht mal zweifelsfrei erkennen. Aber vielleicht Ihr.
+Diese Liste unvollständig, wofür es mehrere Gründe gibt, z.B. fehlen die Objekte einer Absaug- oder Reinigungsstation, da der Ersteller der Liste keine solche hat. Aber vielleicht Ihr. Meldet Euch.
+
+Ergänzungen und Korrekturen der Liste sind willkommen!
 
 * ## cleaninginfo.*
 
