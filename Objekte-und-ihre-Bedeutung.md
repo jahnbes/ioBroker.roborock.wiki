@@ -207,8 +207,30 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
 * ## deviceStatus.*
 
-  > Kommt in Kürze
+  * **back_type** - Back Type
+    > Rückkehrart
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | -1 | nein (nicht beim Rückkehren) |
+    | 0 | fährt zurück |
 
 * ## floors.*
 
-  > Kommt in Kürze
+  * **cleanCount** - Clean count
+    > Reinigungszyklen, Anzahl
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 1 | ein Durchgang |
+    | 2 | zwei Durchgänge |
+    | 3 | drei Durchgänge |
+
+  * **n.xx** - Etagen- und Raumname
+    > Etagen- und Raumname aus der Handy-App
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | n | Etagennummer - Etagenname|
+    | xx | Raumnummer - Raumname|
+  
