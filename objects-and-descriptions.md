@@ -109,7 +109,7 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
   * **find_me** - Find me
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | true    | suchen, Roboter meldet sich <br> vom aktuellen Standort |
+    | true    | suchen, Roboter meldet sich vom aktuellen Standort |
 
   * **resume_segment_clean** - Resume room cleaning
     | Wert | Bedeutung                         |
