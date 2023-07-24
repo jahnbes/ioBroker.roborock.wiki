@@ -2,7 +2,7 @@
 
 Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
-Diese Liste unvollständig, wofür es mehrere Gründe gibt, z.B. fehlen die Objekte einer Absaug- oder Reinigungsstation, da der Ersteller der Liste keine solche hat. Aber vielleicht Ihr. Meldet Euch.
+Sie ist unvollständig, wofür es mehrere Gründe gibt, z.B. fehlen die Objekte einer Absaug- oder Reinigungsstation, da der Ersteller der Liste keine solche hat. Aber vielleicht Ihr. Meldet Euch.
 
 Ergänzungen und Korrekturen der Liste sind willkommen!
 
