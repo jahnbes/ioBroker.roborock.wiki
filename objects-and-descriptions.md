@@ -174,3 +174,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 201    | normal |
     | 202    | mittel |
     | 203    | intensiv |
+
+* ## consumables.*
+
+  > Kommt in Kürze
+
+* ## deviceStatus.*
+
+  > Kommt in Kürze
+
+* ## floors.*
+
+  > Kommt in Kürze
