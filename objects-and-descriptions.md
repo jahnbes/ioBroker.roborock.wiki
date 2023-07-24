@@ -87,14 +87,14 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
   * **wash_count** - Number of washes
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | n    | Anzahl <br> (der Reinigungen in der Waschstation?) |
+    | n    | Anzahl (der Reinigungen in der Waschstation?) |
 
 * ## commands.*
 
   * **app_charge** - Charge vacuum
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | true    | Andocken an Ladestation, <br> Laden beginnt |
+    | true    | Andocken an Ladestation, Laden beginnt |
 
   * **app_pause** - Pause vacuum
     | Wert | Bedeutung                         |
@@ -115,3 +115,17 @@ Mir ist klar, dass diese Liste nicht vollständig ist, wofür es mehrere Gründe
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | true    | Fortsetzen der Einzelzimmerreinigung |
+
+  * **resume_zoned_clean** - Resume zone cleaning
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | true    | Fortsetzen der Zonenreinigung |
+
+  * **set_carpet_clean_mode** - Carpet Avoidance Mode
+    > Teppichvermeidungsmodus
+  
+    | Wert | Bedeutung                         |
+    | :---:  | :---:                               |
+    | 0    | vermeiden Teppich / avoid |
+    | 1    | anheben Wischmopp / rise |
+    | 2    | ignorieren Teppich / ignore |
