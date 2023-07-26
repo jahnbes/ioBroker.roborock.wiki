@@ -2,8 +2,6 @@
 
 Diese Liste soll neuen Nutzern Hilfestellung bei der Verwendung des Adapters geben.
 
-Sie ist unvollständig, wofür es mehrere Gründe gibt, z.B. fehlen die Objekte einer Absaug- oder Reinigungsstation, da Autor keine solche Station hat. Aber vielleicht Ihr, meldet Euch.
-
 Ergänzungen und Korrekturen der Liste sind willkommen!
 
 * ## cleaninginfo.*
@@ -383,4 +381,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-  
+    
