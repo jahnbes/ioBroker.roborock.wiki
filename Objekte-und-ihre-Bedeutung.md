@@ -242,8 +242,9 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **home_sec_status** - Home Security Status
     > Sicherheitsstatus (?)
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---:  | :---: |
+    | 0 | ? |
     | 101    | bei Kamera eingeschaltet |
     | 102    | bei Kamera ausgeschaltet |
 
@@ -330,18 +331,22 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 1    | installiert |
 
   * **water_box_custom_mode** - Scrub Intensity
-    > Wischintensität
+    > ?
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
+    | ?    | ? |
+  
+  * **water_box_mod** - Amount of water to use
+    > Wischintensität
+  
+    | Wert | Bedeutung |
+    | :---:  | :---: |
     | 200    | aus |
     | 201    | normal |
     | 202    | mittel |
     | 203    | intensiv |
 
-  * **water_box_mod** - Amount of water to use
-    > ?
-  
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 202    | mittel |
@@ -380,4 +385,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-       
+         
