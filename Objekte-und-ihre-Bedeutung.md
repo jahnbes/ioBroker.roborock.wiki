@@ -6,136 +6,137 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **clean_area** - Total Area
 
-    | Wert | Bedeutung                         |
-    | :---:  | :---                               |
-    | n    | Summe der gereinigten Fläche in m²|
+    | Wert | Bedeutung |
+    | :---: | :--- |
+    | n | Summe der gereinigten Fläche in m²|
 
   * **clean_count** - Cycles
 
-    | Wert | Bedeutung                         |
-    | :---:  | :---                               |
-    | n    | Gesamtzahl der Reinigungszyklen |
+    | Wert | Bedeutung |
+    | :---: | :--- |
+    | n | Gesamtzahl der Reinigungszyklen |
 
   * **clean_time** - Total Time
 
-    | Wert | Bedeutung                         |
-    | :---:  | :---                               |
-    | n    | Dauer insgesamt in Stunden |
+    | Wert | Bedeutung |
+    | :---: | :--- |
+    | n | Dauer insgesamt in Stunden |
 
   * **dust_collection_count** - Times Dust Collected
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | ? |
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | ? |
 
 * ## cleaninginfo.Records.n
 
   * **cleaninginfo.Records.n**
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | Nummer des Reinigungsvorganges |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Nummer des Reinigungsvorganges |
 
   * **area** - Cleaning Area
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | gereinigte Fläche in m² |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | gereinigte Fläche in m² |
 
   * **begin** - Start cleaning time
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | ...    | Start (Tag, Uhrzeit) |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | ... | Start (Tag, Uhrzeit) |
 
   * **clean_type** - Clean Type
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 2    | ? |
     | 3    | ? |
 
   * **complete** - Completion Type
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 1    | ? |
 
   * **duration** - Duration cleaning time
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | Reinigungsdauer in Minuten |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Reinigungsdauer in Minuten |
 
   * **end** - End cleaning time
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | ...    | Ende (Tag, Uhrzeit) |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | ... | Ende (Tag, Uhrzeit) |
 
   * **finish_reason** - Clean Finish Reason
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 54    | ? |
     | 56    | ? |
 
   * **map_flag** - ID of used map
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | Nummer der genutzten Karte, z.B. Etage |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Nummer der genutzten Karte, z.B. Etage |
 
   * **start_type** - Start Type
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 2    | ? |
     | 101    | ? |
 
   * **wash_count** - Number of washes
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | n    | Anzahl (der Reinigungen in der Waschstation?) |
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | n | Anzahl (der Reinigungen in der Waschstation?) |
 
 * ## commands.*
 
   * **app_charge** - Charge vacuum
     >Laden beginnen
 
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | Andocken an Ladestation, Laden beginnt |
 
   * **app_pause** - Pause vacuum
     > Unterbrechnung /  Pause
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | Pause beginnt |
 
   * **app_segment_clean** - Start room cleaning
     > Einzelzimmerreinigung
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | Start Einzelzimmerreinigung |
 
   * **find_me** - Find me
     > Suche nach dem Roboter
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | suchen, Roboter meldet sich vom aktuellen Standort |
 
   * **resume_segment_clean** - Resume room cleaning
     > Einzelzimmerreinigung fortsetzen
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | Fortsetzen der Einzelzimmerreinigung |
 
   * **resume_zoned_clean** - Resume zone cleaning
     > Zonenreinigung fortsetzen
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | true    | Fortsetzen der Zonenreinigung |
 
   * **set_carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | vermeiden Teppich / avoid |
     | 1    | anheben Wischmopp / rise |
     | 2    | ignorieren Teppich / ignore |
@@ -143,8 +144,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **set_custom_mode** - Sunction power
     > Saugstärke
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 101    | leise |
     | 102    | normal / balanced |
     | 103    | turbo |
@@ -155,8 +156,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **set_mop_mode** - Mop Route
     > Wischroute
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 300    | normal |
     | 301    | gründlich |
     | 303    | gründlich+ |
@@ -164,8 +165,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **set_water_box_custom_mode** - Scrub intensity
     > Wischintensität
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 200    | aus |
     | 201    | normal |
     | 202    | mittel |
@@ -176,29 +177,29 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **125** - Main brush life
     > Hauptbürste
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0 … 100 % | Zustand der Hauptbürste (Nutzungsdauer, ok = 100%) |
 
   * **126** - Side brush life
     > seitliche Bürste
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0 … 100 % | Zustand der seitlichen Bürste  (Nutzungsdauer, ok = 100%) |
 
   * **127** - Filter life
     > Filter
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0 … 100 % | Zustand des Staubfilters (Nutzungsdauer, ok = 100%) |
 
   * **sensor_dirty_time** - Sensors time since last cleaning
     > Zustand der Sensoren
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | n | Zeit seit der letzten Reinigung in Stunden |
 
 * ## deviceStatus.*
@@ -206,23 +207,23 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **back_type** - Back Type
     > Rückkehrart
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | -1 | nein (ist nicht beim Rückkehren) |
     | 0 | fährt zurück |
 
   * **battery** - Battery Percentage
     > Ladezustand des Akkus
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0 … 100 % | Akkuladezustand |
 
   * **carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | vermeiden Teppich / avoid |
     | 1    | anheben Wischmopp / rise |
     | 2    | ignorieren Teppich / ignore |
@@ -230,8 +231,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **fan_power** - Fan power
     > Saugstärke
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 101    | leise |
     | 102    | normal / balanced |
     | 103    | turbo |
@@ -251,8 +252,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **in_cleaning** - is Cleaning
     > Reinigungsart
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | nein |
     | 2    | Zone |
     | 3    | Raum |
@@ -260,48 +261,48 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **in_fresh_state** - in Fresh State
     > ?
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | ? |
     | 1    | ? |
 
   * **in_returning** - is returning
     > auf Rückkehr
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | nein |
     | 1    | ja |
 
   * **is_exploring** - is Exploring
     > Räume erkunden, Karte erstellen
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | nein |
     | 1    | ja |
 
   * **is_locating** - is Locating
     > Positionsbestimmung
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | nein |
     | 1    | ja |
 
   * **lab_status** - Lab Status
     > ?
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | ? |
     | 1    | ? |
 
   * **mop_mode** - Mop mode
     > Wischroute
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 300    | normal |
     | 301    | gründlich |
     | 303    | gründlich+ |
@@ -309,7 +310,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **state** - State
     > Status
   
-    | Wert | Bedeutung                         |
+    | Wert | Bedeutung |
     | :---:  | :---:                           |
     | 2    | ? |
     | 3    | inaktiv / idle |
@@ -325,16 +326,16 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **water_box_carriage_status** - Water Box Carriage Status
     > Wischmopp
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | entfernt |
     | 1    | installiert |
 
   * **water_box_custom_mode** - Scrub Intensity
     > ?
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | ?    | ? |
   
   * **water_box_mod** - Amount of water to use
@@ -350,16 +351,16 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **water_box_status** - Water Box Status
     > Wassertank
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | entfernt |
     | 1    | installiert |
 
   * **water_shortage_status** - Water Shortage Status
     > Wasserstand Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 0    | ? |
     | 1    | ? |
 
@@ -368,8 +369,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **cleanCount** - Clean count
     > Reinigungszyklen, Anzahl
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | 1 | ein Durchgang |
     | 2 | zwei Durchgänge |
     | 3 | drei Durchgänge |
@@ -377,8 +378,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **n.xx** - Etagen- und Raumname
     > Etagen- und Raumname aus der Handy-App
   
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
+    | Wert | Bedeutung |
+    | :---: | :---: |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-               
+                 
