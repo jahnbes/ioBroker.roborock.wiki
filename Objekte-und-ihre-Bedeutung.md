@@ -347,10 +347,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 202    | mittel |
     | 203    | intensiv |
 
-    | Wert | Bedeutung                         |
-    | :---:  | :---:                               |
-    | 202    | mittel |
-
   * **water_box_status** - Water Box Status
     > Wassertank
   
@@ -385,4 +381,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-         
+           
