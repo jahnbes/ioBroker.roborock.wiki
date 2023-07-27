@@ -94,41 +94,36 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **app_pause** - Pause vacuum
     > Unterbrechnung /  Pause
-      | Wert | Bedeutung |
+    | Wert | Bedeutung |
     | :---: | :---: |
     | true | Pause beginnt |
 
   * **app_segment_clean** - Start room cleaning
     > Einzelzimmerreinigung
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | true | Start Einzelzimmerreinigung |
 
   * **find_me** - Find me
     > Suche nach dem Roboter
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | true | suchen, Roboter meldet sich vom aktuellen Standort |
 
   * **resume_segment_clean** - Resume room cleaning
     > Einzelzimmerreinigung fortsetzen
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | true | Fortsetzen der Einzelzimmerreinigung |
 
   * **resume_zoned_clean** - Resume zone cleaning
     > Zonenreinigung fortsetzen
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | true | Fortsetzen der Zonenreinigung |
 
   * **set_carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | vermeiden Teppich / avoid |
@@ -137,7 +132,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **set_custom_mode** - Sunction power
     > Saugstärke
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 101 | leise |
@@ -149,7 +143,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **set_mop_mode** - Mop Route
     > Wischroute
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 300 | normal |
@@ -158,7 +151,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **set_water_box_custom_mode** - Scrub intensity
     > Wischintensität
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 200 | aus |
@@ -170,28 +162,24 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **125** - Main brush life
     > Hauptbürste
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 … 100 % | Zustand der Hauptbürste (Nutzungsdauer, ok = 100%) |
 
   * **126** - Side brush life
     > seitliche Bürste
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 … 100 % | Zustand der seitlichen Bürste  (Nutzungsdauer, ok = 100%) |
 
   * **127** - Filter life
     > Filter
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 … 100 % | Zustand des Staubfilters (Nutzungsdauer, ok = 100%) |
 
   * **sensor_dirty_time** - Sensors time since last cleaning
     > Zustand der Sensoren
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | n | Zeit seit der letzten Reinigung in Stunden |
@@ -200,7 +188,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **back_type** - Back Type
     > Rückkehrart
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | -1 | nein (ist nicht beim Rückkehren) |
@@ -208,14 +195,12 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **battery** - Battery Percentage
     > Ladezustand des Akkus
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 … 100 % | Akkuladezustand |
 
   * **carpet_clean_mode** - Carpet Avoidance Mode
     > Teppichvermeidungsmodus
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | vermeiden Teppich / avoid |
@@ -224,7 +209,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **fan_power** - Fan power
     > Saugstärke
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 101 | leise |
@@ -236,7 +220,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **home_sec_status** - Home Security Status
     > Sicherheitsstatus (?)
-  
     | Wert | Bedeutung |
     | :---:  | :---: |
     | 0 | ? |
@@ -245,7 +228,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **in_cleaning** - is Cleaning
     > Reinigungsart
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | nein |
@@ -254,7 +236,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **in_fresh_state** - in Fresh State
     > ?
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | ? |
@@ -262,7 +243,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **in_returning** - is returning
     > auf Rückkehr
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | nein |
@@ -270,7 +250,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **is_exploring** - is Exploring
     > Räume erkunden, Karte erstellen
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | nein |
@@ -278,7 +257,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **is_locating** - is Locating
     > Positionsbestimmung
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | nein |
@@ -286,7 +264,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **lab_status** - Lab Status
     > ?
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | ? |
@@ -294,7 +271,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **mop_mode** - Mop mode
     > Wischroute
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 300 | normal |
@@ -303,7 +279,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **state** - State
     > Status
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 2 | ? |
@@ -319,7 +294,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **water_box_carriage_status** - Water Box Carriage Status
     > Wischmopp
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | entfernt |
@@ -327,14 +301,12 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **water_box_custom_mode** - Scrub Intensity
     > ?
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | ? | ? |
   
   * **water_box_mod** - Amount of water to use
     > Wischintensität
-  
     | Wert | Bedeutung |
     | :---:  | :---: |
     | 200 | aus |
@@ -344,7 +316,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **water_box_status** - Water Box Status
     > Wassertank
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | entfernt |
@@ -352,7 +323,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **water_shortage_status** - Water Shortage Status
     > Wasserstand Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 0 | ? |
@@ -362,7 +332,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **cleanCount** - Clean count
     > Reinigungszyklen, Anzahl
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | 1 | ein Durchgang |
@@ -371,9 +340,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **n.xx** - Etagen- und Raumname
     > Etagen- und Raumname aus der Handy-App
-  
     | Wert | Bedeutung |
     | :---: | :---: |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-                   
+             
