@@ -88,6 +88,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 
   * **app_charge** - Charge vacuum
     >Laden beginnen
+  
     | Wert | Bedeutung |
     | :---: | :---: |
     | true | Andocken an Ladestation, Laden beginnt |
@@ -344,4 +345,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---: | :---: |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-             
+          
