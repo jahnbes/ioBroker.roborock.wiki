@@ -24,7 +24,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---                               |
     | n    | Dauer insgesamt in Stunden |
 
-  * **dust_collection_count** - Times Dust Collectede
+  * **dust_collection_count** - Times Dust Collected
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | n    | ? |
@@ -70,8 +70,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **finish_reason** - Clean Finish Reason
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 54    | ? |
-    | 56    | ? |
+    | 54    | ? Zonenreinigung beendet |
+    | 56    | ? Einzelzimmerreinigung beendet |
 
   * **map_flag** - ID of used map
     | Wert | Bedeutung                         |
@@ -81,8 +81,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   * **start_type** - Start Type
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 2    | ? |
-    | 101    | ? |
+    | 2    | ? Einzelzimmer - iobroker |
+    | 101    | ? Zone - Handy-App |
 
   * **wash_count** - Number of washes
     | Wert | Bedeutung                         |
@@ -271,8 +271,8 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
-    | 0    | ? |
-    | 1    | ? |
+    | 0    | nein |
+    | 1    | ja |
 
   * **is_exploring** - is Exploring
     > Räume erkunden, Karte erstellen
@@ -296,6 +296,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | Wert | Bedeutung                         |
     | :---:  | :---:                               |
     | 0    | ? |
+    | 1    | ? |
 
   * **mop_mode** - Mop mode
     > Positionsbestimmung
@@ -320,7 +321,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 11   | Punktreinigung |
     | 16   | Fahrt zum Ziel |
     | 17   | Zonenreinigung |
-    | 17   | Raumreinigung |
+    | 18   | Raumreinigung |
 
   * **water_box_carriage_status** - Water Box Carriage Status
     > Wischmopp
@@ -381,4 +382,4 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | :---:  | :---:                               |
     | n | Etagennummer - Etagenname|
     | xx | Raumnummer - Raumname|
-    
+      
