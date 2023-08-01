@@ -386,7 +386,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
 * ## deviceStatus.*
 
   * **dock_error_status** - Dock Error Status
-    > Fehlernummer Dock
+    > Dock Fehlernummer
 
     | Wert | Bedeutung |
     | :---: | :---: |
