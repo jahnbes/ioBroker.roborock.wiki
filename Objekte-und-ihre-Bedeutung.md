@@ -401,6 +401,15 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
   
 * ## deviceStatus.*
 
+  * **back_type** - Back Type
+    > Wie der roborock in die Reinigungsstation fährt
+
+    | Wert | Bedeutung |
+    | :---: | :---: |
+    | -1 | NULL (wird immer auf diesen Wert zurück gesetzt.) |
+    | 0 | Vorwärts -> Laden und Staubbehälter entleeren |
+    | 1 | Rückwärts -> Mopp Waschen |
+
   * **dock_error_status** - Dock Error Status
     > Dock Fehlernummer
 
