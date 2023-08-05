@@ -22,7 +22,6 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | n | Dauer insgesamt in Stunden |
 
   * **dust_collection_count** - Times Dust Collected
-    
     >Dock
     >Anzahl der Entleerungen des Staubbehälters im Dock
 
