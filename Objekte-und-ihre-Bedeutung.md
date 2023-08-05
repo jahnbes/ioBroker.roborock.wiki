@@ -361,7 +361,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | 1 | installiert |
 
   * **water_shortage_status** - Water Shortage Status
-    > Wasserstand Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
+    > Wasserstand (Wovon? Keine Abhängigkeit vom Füllstand des Robotertankes festzustellen.)
 
     | Wert | Bedeutung |
     | :---: | :---: |
