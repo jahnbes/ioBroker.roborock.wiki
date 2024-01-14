@@ -154,7 +154,7 @@ Ergänzungen und Korrekturen der Liste sind willkommen!
     | Wert | Bedeutung |
     | :---: | :---: |
     | Avoid | vermeiden Teppich |
-    | Rise | anheben Wischmoppe |
+    | Rise | anheben Wischmopp |
     | Ignore | ignorieren Teppich |
 
 * **set_custom_mode** - Sunction power
